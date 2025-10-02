@@ -1,0 +1,5 @@
+{
+  "name": "Meeting Cost Calculator",
+  "description": "An intuitive application to calculate the total cost of a meeting based on attendees, average wage, duration, and other direct costs. Helps organizations understand and optimize their meeting expenses.",
+  "requestFramePermissions": []
+}
